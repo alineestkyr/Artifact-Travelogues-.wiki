@@ -1,1 +1,0 @@
-Here is the guide for formatting your findings. Also explains how to properly credit your sources.
