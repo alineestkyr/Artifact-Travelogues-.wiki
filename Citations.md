@@ -1,0 +1,1 @@
+How to properly credit external sources for this project.
