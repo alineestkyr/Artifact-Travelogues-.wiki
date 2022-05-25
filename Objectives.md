@@ -1,1 +1,0 @@
-These are the objectives of the Artifact Travelogues Project 
